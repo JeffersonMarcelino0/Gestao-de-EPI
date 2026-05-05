@@ -20,3 +20,16 @@ html {
 body {
   margin-bottom: 60px;
 }
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.input-group-text {
+    border-radius: 10px 0 0 10px;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
